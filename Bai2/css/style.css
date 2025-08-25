@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid #000;
+}
+.header {
+    display: flex;
+    border-bottom: 1px solid #000;
+}
+.logo {
+    flex-basis: 30%;
+    border-right: 1px solid #000;
+    text-align: center;
+    padding: 30px;
+}
+.banner {
+    flex-basis: 70%;
+    text-align: center;
+    padding: 30px;
+}
+.menu {
+    display: flex;
+    border-bottom: 1px solid #000;
+}
+.menu div.home{
+    flex-basis: 10%;
+    padding: 10px 20px;
+    border-right: 1px solid #000;
+    text-align: center;
+}
+.menu div.product{
+    flex-basis: 18%;
+    padding: 10px 20px;
+    border-right: 1px solid #000;
+    text-align: center;
+}
+.menu div.order{
+    flex-basis: 18%;
+    padding: 10px 20px;
+    border-left: 1px solid #000;
+    text-align: center;
+}
+.menu div:last-child {
+    margin-left: auto;
+    border-right: none;
+}
+.main {
+    display: flex;
+    height: 600px;
+}
+.sidebar {
+    flex-basis: 25%;
+    border-right: 1px solid #000;
+    padding: 20px;
+    text-align: center;
+    align-content: center;
+}
+.content {
+    flex-basis: 75%;
+    padding: 20px;
+    text-align: center;
+}
+.logo, .banner, .menu div, .sidebar, .content {
+    font-weight: bold;
+}

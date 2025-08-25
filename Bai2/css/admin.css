@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid #000;
+    display: flex;
+}
+.product{
+    display: block;
+    flex-basis: 20%;
+    border-right: 1px solid #000;
+    padding: 40px 20px 0 20px;
+    text-align: center;
+}
+.product p{
+    border: 1px solid #000;
+    align-content: center;
+    width: 100%;
+    height: 10vh;
+    padding: 10px;
+}
+.main{
+    flex-basis: 80%;
+    height: 600px;
+}
+.menu{
+    border-bottom: 1px solid #000;
+    text-align: center;
+    padding: 20px 0;
+}
+.list-user{
+    text-align: center;
+    padding: 20px 0;
+}

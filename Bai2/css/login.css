@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+form {
+    display: block;
+    width: 500px;
+    height: 500px;
+    padding: 30px;
+    text-align: center;
+}
+form fieldset {
+    height: 400px;
+}
+.username{
+    display: block;
+    margin-bottom: 20px;
+}
+.password{
+    display: block;
+    margin-bottom: 10px;
+}
+.login{
+    display: inline-block;
+    margin-bottom: 10px;
+}
+.register{
+    display: inline-block;
+}
